@@ -159,3 +159,13 @@ numpy
 
 **Rayzan Fazri Ramdany**  
 Data Science and Machine Learning Bootcamp — Dibimbing.id
+
+## Demo web (Vercel)
+
+Folder `web/` berisi versi web tanpa MongoDB: halaman chat dan satu API kecil yang memanggil Gemini. FAQ dicari dengan kata kunci (BM25) dari `web/agent/faq.json`, salinan `data/common_info_dataset.json`.
+
+1. Import repo ini di Vercel, lalu isi **Root Directory** dengan `web`.
+2. Tambahkan environment variable `GOOGLE_API_KEY`. `GEMINI_MODEL` opsional, bawaannya `gemini-flash-lite-latest`.
+3. Deploy.
+
+Tes: `cd web && npm test`

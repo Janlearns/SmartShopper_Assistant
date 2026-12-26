@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SmartShopper Assistant</title>
+    <meta name="description" content="AI agent belanja: rekomendasi produk dan jawaban dari 230 FAQ toko online." />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500&amp;family=Newsreader:wght@300;400&amp;display=swap" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>SmartShopper Assistant</h1>
+      <p>
+        AI agent yang memilih sendiri: mencari produk atau membaca 230 FAQ toko. Katalognya contoh, berisi laptop, HP, dan headphone.
+        <a href="https://github.com/Janlearns/SmartShopper_Assistant" target="_blank" rel="noopener">Kode sumber</a>
+      </p>
+    </header>
+    <main>
+      <div id="examples">
+        <button type="button" data-text="Rekomendasikan laptop dengan budget 7 juta">Laptop 7 juta</button>
+        <button type="button" data-text="Berapa lama waktu pengiriman?">Lama pengiriman</button>
+        <button type="button" data-text="Bagaimana kalau saya lupa password?">Lupa password</button>
+      </div>
+      <div id="log" role="log" tabindex="0" aria-label="Percakapan"></div>
+      <p id="error" role="alert"></p>
+      <form id="form">
+        <textarea rows="2" maxlength="500" aria-label="Pertanyaan kamu" placeholder="Tulis pertanyaan"></textarea>
+        <button>Kirim</button>
+      </form>
+    </main>
+    <script type="module" src="smartshopper.js"></script>
+  </body>
+</html>
